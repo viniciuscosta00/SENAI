@@ -1,0 +1,31 @@
+CREATE TABLE produtos(
+ID SERIAL PRIMARY KEY,
+nome VARCHAR(20) NOT NULL,
+descricao VARCHAR(100),
+quantidade INTEGER NOT NULL,
+quantidade_minima INTEGER,
+dosagem VARCHAR(10) NOT NULL,
+principio_ativo VARCHAR(20),
+validade TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE usuarios(
+ID SERIAL PRIMARY KEY,
+nome VARCHAR(40) NOT NULL,
+senha VARCHAR(10)NOT NULL,
+email VARCHAR(30)
+);
+
+
+CREATE TABLE estoque(
+ID SERIAL PRIMARY KEY,
+id_produto VARCHAR(10),
+id_usuario VARCHAR(10),
+quantidade INTEGER,
+quantidade_minima INTEGER,
+tipo_movimentação VARCHAR (10),
+data_movimentacao TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+
+

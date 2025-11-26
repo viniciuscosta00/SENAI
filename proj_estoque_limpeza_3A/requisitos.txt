@@ -1,0 +1,45 @@
+Requisitos para Módulo de Produtos (materiais)
+RF-PROD-001: Cadastrar materiais
+    O sistema deve permitir o cadastro de novos materiais de limpeza:
+    nome, descrição, características adicionais, unidade de medida.
+RF-PROD-002: Editar materiais
+    O sistema deve permitir a edição de dados dos materiais cadastrados.
+RF-PROD-003: Excluir materiais
+    O sistema deve permitir a exclusão de materiais cadastrados.
+RF-PROD-004: Quantidade minima
+    O sistema deve permitir o cadastro de uma quantidade mínima para cada material. 
+
+Requisitos para autenticação e usuário
+RF-AUT-001: Tela de login
+    O sistema deve possuir uma tela de login para autenticação dos usuários.
+RF-AUT-002: Validar credinciais
+    O sistema deve validar as credenciais de usuário e senha para permitir o acesso.
+RF-AUT-003: Protger senhas
+    O sistema deve armazenar as senhas de forma segura (hashing).
+RF-AUT-004: Apresentar usuário logado
+    O sistema deve exibir o nome do usuário logado na interface.
+RF-AUT-005: Botão de logout
+    O sistema deve permitir um botão de logout do usuário.
+RF-AUT-006: Restringir funcionalidades
+    O sistema deve restringir o acesso a certas funcionalidades apenas para usuários não autenticados.
+
+Requisitos para tela principal
+RF-TP-001: Tela principal
+    O sistema dedeve exibir um resumo do estoque, listando todos os materiais cadastrados com suas quantidades atuais.
+RF-TP-002: Destaque de materiais com estoque baixo
+    O sistema deve destacar visualmente os materiais que estão com estoque baixo.
+RF-TP-003: Busca de materiais
+    O sistema deve permitir a busca de materiais.
+RF-TP-004: Navegação para telas
+    O sistema deve permitir a navegação para telas de cadastro, movimentação e relatórios.
+
+Requisitos para movimentação de estoque
+RF-MOV-001: Registrar entrada de materiais
+    O sistema deve permitir o registro de entradas de materiais no estoque, atualizando a quantidade disponível.
+RF-MOV-002: Registrar saída de materiais
+    O sistema deve permitir o registro de saídas de materiais do estoque, atualizando a quantidade disponível.
+RF-MOV-003: Registro do responsável
+    O sistema deve ter umcampo ou pegar o usuário logado para registrar o responsável pela movimentação.
+RF-MOV-004: Registro de data e hora
+    O sistema deve registrar a data e hora de cada movimentação.
+    

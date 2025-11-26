@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Autenticação de Usuário</title>
+    <link rel="stylesheet" href="cadastro_produto.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Olá, {{ usuario }}!</h1>
+            <div class="nav-links">
+                <a href="">Ver Estoque</a>
+                <a href="login.html">Sair</a>
+            </div>
+        </div>
+    </div>
+
+        <div class="form-container">
+            <h2>Cadastrar/Adicionar Produto</h2>
+            <form action="{{ url_for('cadastro_produto') }}" method="post">
+            <label for="nome">Nome do Produto:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="descricao">Descrição:</label>
+            <textarea name="descricao" id="descricao"></textarea> 
+            
+            <label for="quantidade">Quantidade (Entrada):</label>
+            <input type="number" id="quantidade" name="quantidade" required >
+
+            <label for="preco">Preço</label>
+            <input type="number" id="preco" name="preco" step="0.01" required>
+
+            <label for="quantidade_minima">Quantidade Mínima para Alerta:</label>
+            <input type="number" id="quantidade_minima" name="quantidade_minima" value="1" min="1" required>
+            <button type="submit">Cadastrar Produtos</button>
+        </form>
+    </div>
+</body>
+</html>

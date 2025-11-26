@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tela_principal.css">
+    <title>Tela Principal - VetStock</title>
+</head>
+<body>
+
+<div class="container">
+    <h1>Dashboard</h1>
+    <p>Olá Vinicius</p>
+
+    <div>
+        <button class="botao_saida">SAIR</button>
+    </div>
+
+    <hr>
+    
+    <h2>MENU</h2>
+    <div class="menu">
+        <a>1. REGISTRAR ENTRADA</a>
+        <a>2. REGISTRAR SAÍDA</a>
+        <a>3. CADASTRO/EDIÇÃO PRODUTOS</a>
+    </div>
+    
+    <hr>
+
+    <h3>BUSCAR PRODUTO:</h3>
+    <input type="text" placeholder="Digite ID ou nome do produto...">
+    <button>BUSCAR AGORA</button>
+    
+    <hr>
+
+    <h3>RESUMO DO ESTOQUE (DESTAQUES)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>PRODUTO</th>
+                <th>QTD. ATUAL</th>
+                <th>QTD. MÍNIMA</th>
+                <th>STATUS</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>0</td>
+                <td>Vacina Atipulgas</td>
+                <td>5</td>
+                <td>10</td>
+                <td>BAIXO!</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Antirrábica</td>
+                <td>85</td>
+                <td>50</td>
+                <td>OK</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Gaze</td>
+                <td>120</td>
+                <td>100</td>
+                <td>OK</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <hr>
+    
+    <h3>ÚLTIMOS REGISTROS DE MOVIMENTAÇÃO</h3>
+    <textarea>
+30/10/2025 10:30h - ENTRADA: 50x Luva Cirúrgica.
+30/10/2025 09:15h - SAÍDA: 1x Anestésico X.
+29/10/2025 18:45h - ENTRADA: 100x Seringas.
+29/10/2025 15:00h - SAÍDA: 2x Ração RX.
+    </textarea>
+
+</div>
+</body>
+</html>

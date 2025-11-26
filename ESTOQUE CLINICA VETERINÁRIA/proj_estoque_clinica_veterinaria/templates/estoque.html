@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Estoque - VetStock</title>
+    <link rel="stylesheet" href="estoque.css">
+
+
+</head>
+<body>
+
+<div class="container" style="max-width: 950px;">
+    
+    <div class="header" style="text-align: left; margin-bottom: 25px;">
+        <h1>Gestão de Estoque</h1>
+        <div>
+            <button class="botao_saida" style="background-color: red;">SAIR</button>
+        </div>
+    </div>
+    
+    <hr>
+
+    <div class="acoes-estoque" style="margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center;">
+        
+        <input type="text" placeholder="Buscar por nome, código ou princípio ativo..." style="width: 60%; margin-bottom: 0;">
+        <button style="width: 15%;">Buscar</button>
+        
+        <button>
+            + Cadastrar Produto
+        </button>
+    </div>
+
+    <h3>Lista de Produtos</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Produto/Material</th>
+                <th>Qtd. Atual</th>
+                <th>Qtd. Mínima</th>
+                <th>Preço</th>
+                <th>Validade</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+
+            <tr>
+                <td>0</td>
+                <td>Vacina Atipulgas</td>
+                <td>85</td>
+                <td>50</td>
+                <td>50,50</td>
+                <td>01/01/2027</td>
+                <td>
+                    <button>Editar</button>
+                    <button>- Saída</button>
+                </td>
+
+            <tr>
+                <td>5</td>
+                <td>Antirrábica</td>
+                <td>5</td>
+                <td>10</td>
+                <td>320,00</td>
+                <td>15/05/2026</td>
+                <td>
+                    <button>Editar</button>
+                    <button>+ Entrada</button>
+                </td>
+            </tr>
+
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Gaze</td>
+                <td>3</td>
+                <td>2</td>
+                <td>5,00</td>
+                <td>15/12/2025</td>
+                <td>
+                    <button>Editar</button>
+                    <button>Excluir</button>
+                </td>
+            </tr>
+            </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>
